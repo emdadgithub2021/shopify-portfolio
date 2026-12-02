@@ -1,0 +1,10 @@
+BEFORE PUBLISHING
+
+1. Replace your-email@example.com in index.html.
+2. In projects.js, add only the verified public URLs for the 4–5 currently live Shopify stores.
+3. Keep inactive stores as screenshot showcases; do not add broken URLs.
+4. Development stores: add only a preview link if access is intentionally available. Otherwise show screenshots or a recorded walkthrough.
+5. Add real website audit screenshots/report excerpts and Tidio AI Chatbot screenshots/demo when available.
+6. Update project descriptions to accurately state your role and contribution.
+7. Confirm client permission before publishing screenshots, logos, names, URLs or audit materials.
+8. This portfolio does not claim n8n or broader AI automation services.
