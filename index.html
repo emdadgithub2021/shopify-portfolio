@@ -14,117 +14,77 @@ header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);posi
 section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-.035em;margin:8px 0}.section-head p{max-width:590px;color:var(--muted);margin:0;font-size:13px}.count{font-size:12px;color:var(--muted);white-space:nowrap}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}.filter{border:1px solid #d9d5cc;background:transparent;color:#444;padding:8px 13px;border-radius:99px;font-size:11px;cursor:pointer}.filter:hover,.filter.active{background:var(--dark);border-color:var(--dark);color:white}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.card{background:var(--white);border:1px solid var(--line);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #17171712}.preview{height:370px;background:#eeece7;overflow:hidden;cursor:zoom-in;position:relative}.preview img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .45s}.card:hover .preview img{transform:scale(1.025)}.zoom{position:absolute;right:12px;bottom:12px;background:#171717d9;color:#fff;padding:6px 10px;font-size:10px;letter-spacing:.05em}.card-body{padding:17px 18px 19px}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.category{font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:800}.number{font-size:10px;color:#999}.card h3{font-size:18px;line-height:1.25;margin:8px 0 7px}.card p{font-size:12px;color:var(--muted);margin:0 0 13px;min-height:40px}.tag{font-size:10px;color:#777;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;align-items:center}.tag strong{font-weight:600;color:#555}
-.note{background:#eeece6;border-block:1px solid var(--line)}.note-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.note h2{font-size:clamp(27px,4vw,40px);line-height:1.12;letter-spacing:-.035em;margin:9px 0 13px}.note p{color:#5f5d58;font-size:13px}.pill-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill-list span{border:1px solid #d6d1c7;padding:8px 11px;font-size:11px;background:#f8f7f3}
-.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.about h2{font-size:34px;line-height:1.12;letter-spacing:-.04em;margin:8px 0 14px}.about p{font-size:13px;color:var(--muted)}.skill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.skill-list span{background:#f7f6f2;padding:9px 12px;font-size:11px;border:1px solid var(--line)}
-.contact{background:var(--dark);color:#fff;text-align:center;padding:64px 0}.contact h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;margin:10px 0}.contact p{color:#c7c5c0;font-size:13px}.contact .btn{background:#fff;color:var(--dark);border-color:#fff;margin-top:12px}footer{padding:24px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot a{text-decoration:none;margin-left:13px}.foot a:hover{color:var(--accent)}
+.services{background:#eeece6;border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.service-card{background:#fff;border:1px solid var(--line);padding:25px 24px;min-height:175px;transition:transform .2s ease,box-shadow .2s ease}.service-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #17171710}.service-icon{width:38px;height:38px;display:grid;place-items:center;background:#f1eee8;color:var(--accent);font-size:20px;margin-bottom:14px}.service-card h3{font-size:17px;margin:0 0 7px;line-height:1.3}.service-card p{font-size:12px;color:var(--muted);margin:0;max-width:440px}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:start}.about h2{font-size:clamp(27px,3.5vw,38px);line-height:1.13;letter-spacing:-.04em;margin:9px 0 17px;max-width:720px}.about p{font-size:13px;color:var(--muted);max-width:700px}.about-focus{display:grid;gap:10px;margin-top:20px}.about-focus span{font-size:12px;color:#45433f}.about-focus span:before{content:"✓";color:var(--accent);font-weight:800;margin-right:9px}
+.expertise{background:#f7f6f2}.expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.expertise-card{background:#fff;border:1px solid var(--line);padding:22px}.expertise-card h3{font-size:14px;margin:0 0 13px}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill-list span{background:#f7f6f2;padding:7px 10px;font-size:10px;border:1px solid var(--line);color:#555}
+.industries{background:#fff}.industry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}.industry-item{background:#f7f6f2;border:1px solid var(--line);padding:19px 18px;font-size:12px;font-weight:700;display:flex;align-items:center;gap:11px}.industry-item span{font-size:19px}
+.contact{background:var(--dark);color:#fff;text-align:center;padding:68px 0}.contact h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;margin:10px 0}.contact p{color:#c7c5c0;font-size:13px;max-width:650px;margin:0 auto}.contact .btn{background:#fff;color:var(--dark);border-color:#fff;margin-top:22px}footer{padding:24px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* Full-size screenshot viewer */
 .viewer{position:fixed;inset:0;background:#101010ed;z-index:30;display:none;align-items:center;justify-content:center;padding:30px}.viewer.open{display:flex}.viewer img{max-width:min(92vw,1000px);max-height:88vh;object-fit:contain;box-shadow:0 20px 70px #0008}.viewer-close{position:absolute;top:18px;right:22px;background:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}.viewer-caption{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#eee;font-size:12px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.preview{height:340px}.note-grid,.about-grid{grid-template-columns:1fr;gap:22px}}
-@media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:auto;min-height:66px;align-items:flex-start;flex-direction:column;padding:15px 0;gap:10px}nav{gap:14px;flex-wrap:wrap}nav a{font-size:11px}.hero{padding:62px 0 55px}.hero p{font-size:15px}section{padding:52px 0}.section-head{display:block}.count{display:block;margin-top:10px}.grid{grid-template-columns:1fr;gap:17px}.preview{height:420px}.card p{min-height:0}.viewer{padding:12px}.viewer img{max-width:96vw;max-height:84vh}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.preview{height:340px}.about-grid{grid-template-columns:1fr;gap:22px}.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:auto;min-height:66px;align-items:flex-start;flex-direction:column;padding:15px 0;gap:10px}nav{gap:14px;flex-wrap:wrap}nav a{font-size:11px}.hero{padding:62px 0 55px}.hero p{font-size:15px}section{padding:52px 0}.section-head{display:block}.count{display:block;margin-top:10px}.grid{grid-template-columns:1fr;gap:17px}.service-grid,.expertise-grid,.industry-grid{grid-template-columns:1fr}.service-card{min-height:0}.preview{height:420px}.card p{min-height:0}.viewer{padding:12px}.viewer img{max-width:96vw;max-height:84vh}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top" aria-label="Back to top">MD. EMDADUL HAQUE <span>/ SHOPIFY</span></a><nav aria-label="Main navigation"><a href="#work">Selected Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top" aria-label="Back to top">MD. EMDADUL HAQUE <span>/ SHOPIFY</span></a><nav aria-label="Main navigation"><a href="#work">Selected Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#industries">Industries</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="eyebrow">Shopify Store Design & Development</div><h1>Thoughtful Shopify storefronts for better shopping experiences.</h1><p>Selected e-commerce storefront projects across fashion, jewelry, print-on-demand, pet products, home & living, and other niches. Explore the visual work below.</p><div class="actions"><a class="btn" href="#work">Explore selected work</a><a class="btn secondary" href="#contact">Let's work together</a></div><p class="hero-note">15 storefront screenshot showcases · Shopify design · Theme customization · Store development</p></div></section>
 <section id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected projects</div><h2>Shopify storefront portfolio</h2><p>A visual selection of storefronts represented by the screenshots provided. Select a category to filter the projects, or open any screenshot for a larger view.</p></div><div class="count">15 screenshot showcases</div></div><div class="filters" id="filters" aria-label="Filter projects"></div><div class="grid" id="projects"></div></div></section>
-<section class="note" id="services"><div class="wrap note-grid"><div><div class="eyebrow">What I work on</div><h2>Shopify design and development, from storefront to shopping flow.</h2><p>Support for brands that need a polished storefront, clear product discovery and a consistent shopping experience across desktop and mobile.</p></div><div><div class="pill-list"><span>Shopify Store Design</span><span>Shopify Theme Customization</span><span>Shopify 2.0</span><span>Responsive Storefronts</span><span>Product & Collection Layouts</span><span>Landing Pages</span><span>Store Setup</span><span>Store Optimization</span></div></div></div></section>
-
-
-<section class="about" id="about">
-  <div class="wrap about-grid">
-    <div>
-      <div class="eyebrow">About Me</div>
-      <h2>Md. Emdadul Haque</h2>
-
-      <p>
-        I'm a Shopify Designer and Developer helping DTC brands,
-        eCommerce businesses, and agencies build, customize, and
-        improve Shopify storefronts tailored to their business goals.
-      </p>
-
-      <p>
-        My work covers Shopify store design and development,
-        Online Store 2.0 theme customization, responsive layouts,
-        custom Shopify sections, product and collection pages,
-        landing pages, and Figma-to-Shopify implementation.
-      </p>
-
-      <p>
-        Beyond design, I help businesses address practical Shopify
-        challenges, including theme bugs, layout issues, product
-        and cart functionality, app integration, mobile
-        responsiveness, and storefront performance.
-      </p>
-
-      <p>
-        I approach every project with a focus on usability,
-        functionality, performance, and the overall customer
-        shopping experience. My goal is to create storefronts
-        that represent your brand professionally and make it
-        easier for customers to discover and explore your products.
-      </p>
-
-      <p>
-        I work with businesses across fashion, beauty, skincare,
-        lifestyle, home and living, pet products, baby products,
-        and other consumer-focused eCommerce niches.
-      </p>
-
-      <p>
-        Whether you need a new Shopify store, a complete redesign,
-        theme customization, technical troubleshooting, or
-        improvements to an existing storefront, I'm ready to
-        help turn your requirements into a practical solution.
-      </p>
-
-      <p>
-        <strong>
-          Have a Shopify project in mind? Let's discuss your goals
-          and build a better shopping experience for your customers.
-        </strong>
-      </p>
-
-      <p class="about-note">
-        Note: Some portfolio projects are presented through
-        screenshots as visual showcases. They are not claims
-        that every featured store is currently active.
-      </p>
-    </div>
-
-    <div>
-      <div class="eyebrow">Core Skills & Expertise</div>
-      <div class="skill-list">
-        <span>Shopify Store Design</span>
-        <span>Shopify Development</span>
-        <span>Shopify 2.0</span>
-        <span>Shopify Plus</span>
-        <span>Theme Customization</span>
-        <span>Shopify Liquid</span>
-        <span>Custom Shopify Sections</span>
-        <span>Responsive Design</span>
-        <span>Figma to Shopify</span>
-        <span>Landing Page Design</span>
-        <span>Product Page Optimization</span>
-        <span>Collection Page Design</span>
-        <span>Shopify Bug Fixing</span>
-        <span>Shopify App Integration</span>
-        <span>API Integration</span>
-        <span>Speed Optimization</span>
-        <span>Technical SEO</span>
-        <span>Conversion Optimization</span>
-        <span>JavaScript</span>
-        <span>TypeScript</span>
-        <span>React</span>
-        <span>Next.js</span>
-        <span>Node.js</span>
-      </div>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">03 · Shopify Services</div><h2>Shopify Services</h2><p>Clear services that tell potential clients exactly how you can help.</p></div></div>
+    <div class="service-grid">
+      <article class="service-card"><div class="service-icon" aria-hidden="true">✦</div><h3>Store Design</h3><p>Store setup, redesign, responsive layouts and storefront customization.</p></article>
+      <article class="service-card"><div class="service-icon" aria-hidden="true">&lt;/&gt;</div><h3>Theme Development</h3><p>Shopify 2.0, Liquid customization, custom sections and theme features.</p></article>
+      <article class="service-card"><div class="service-icon" aria-hidden="true">▤</div><h3>Landing Pages</h3><p>Product pages, collection layouts and mobile-friendly landing pages.</p></article>
+      <article class="service-card"><div class="service-icon" aria-hidden="true">↗</div><h3>Store Optimization</h3><p>Speed improvements, UX enhancements, CRO and technical SEO.</p></article>
     </div>
   </div>
 </section>
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Have a Shopify project?</div><h2>Let's build a better storefront.</h2><p>Available for Shopify design, development and agency overflow projects.</p><a class="btn" href="https://www.linkedin.com/in/emdad2018/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div></section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div><div class="eyebrow">04 · About Me</div>
+      <h2>Shopify Developer | Shopify Expert | CRO, Design &amp; Store Audit</h2>
+      <p>I'm a Shopify Developer and Expert focused on building, customizing and optimizing professional eCommerce storefronts.</p>
+      <p>I help entrepreneurs, eCommerce brands and agencies create responsive Shopify stores with thoughtful design, practical functionality and a smooth shopping experience.</p>
+      <p>My work combines Shopify design, theme development, conversion rate optimization (CRO) and store auditing to help businesses improve their storefronts and deliver better customer experiences.</p>
+    </div>
+    <div><div class="eyebrow">My Core Focus</div><div class="about-focus">
+      <span>Shopify Store Design &amp; Development</span><span>Shopify Theme Customization</span><span>Conversion Rate Optimization (CRO)</span><span>Shopify Store Audit &amp; Improvements</span>
+    </div></div>
+  </div>
+</section>
+
+<section class="expertise" id="expertise">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">05 · Technical Expertise</div><h2>Tools &amp; Technologies</h2><p>Technologies and platforms I work with to design, develop and customize Shopify storefronts.</p></div></div>
+    <div class="expertise-grid">
+      <div class="expertise-card"><h3>Shopify Development</h3><div class="skill-list"><span>Shopify 2.0</span><span>Shopify Liquid</span><span>Shopify Plus</span><span>Theme Customization</span><span>Custom Sections</span><span>API Integration</span></div></div>
+      <div class="expertise-card"><h3>Frontend Development</h3><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span></div></div>
+      <div class="expertise-card"><h3>Backend Development</h3><div class="skill-list"><span>Node.js</span></div></div>
+      <div class="expertise-card"><h3>Shopify Page Builders</h3><div class="skill-list"><span>PageFly</span><span>GemPages</span><span>Replo</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="industries" id="industries">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">06 · Industries</div><h2>Industries I Work With</h2><p>Shopify storefront experiences tailored to different products, audiences and brand identities.</p></div></div>
+    <div class="industry-grid">
+      <div class="industry-item"><span aria-hidden="true">◈</span>Fashion &amp; Apparel</div><div class="industry-item"><span aria-hidden="true">✧</span>Beauty &amp; Skincare</div><div class="industry-item"><span aria-hidden="true">◇</span>Jewelry &amp; Accessories</div><div class="industry-item"><span aria-hidden="true">⌂</span>Home &amp; Lifestyle</div><div class="industry-item"><span aria-hidden="true">♡</span>Pet Products</div><div class="industry-item"><span aria-hidden="true">☼</span>Baby Products</div><div class="industry-item"><span aria-hidden="true">▣</span>Print on Demand</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap"><div class="eyebrow">07 · Let's Work Together</div><h2>Have a Shopify Project in Mind?</h2>
+    <p>Let's build something great for your eCommerce business. Whether you need a new Shopify store, custom theme development, landing pages or store optimization, let's discuss your project requirements.</p>
+    <a class="btn" href="#work">Explore My Work</a>
+  </div>
+</section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Md. Emdadul Haque · Shopify Portfolio</span><span><a href="https://www.upwork.com/freelancers/emdadshopifydev" target="_blank" rel="noopener noreferrer">Upwork</a><a href="https://github.com/emdadgithub2021" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/emdad2018/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Md. Emdadul Haque · Shopify Portfolio</span><span>Shopify Design · Development · CRO</span></div></footer>
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Storefront screenshot viewer"><button class="viewer-close" id="viewerClose" aria-label="Close screenshot">×</button><img id="viewerImage" alt="Expanded Shopify storefront screenshot"><div class="viewer-caption" id="viewerCaption"></div></div>
 <script src="projects.js"></script>
 <script>
