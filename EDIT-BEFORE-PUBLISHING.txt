@@ -1,10 +1,13 @@
-BEFORE PUBLISHING
+SHOPIFY PORTFOLIO — FINAL REVIEW CHECKLIST
 
-1. Replace your-email@example.com in index.html.
-2. In projects.js, add only the verified public URLs for the 4–5 currently live Shopify stores.
-3. Keep inactive stores as screenshot showcases; do not add broken URLs.
-4. Development stores: add only a preview link if access is intentionally available. Otherwise show screenshots or a recorded walkthrough.
-5. Add real website audit screenshots/report excerpts and Tidio AI Chatbot screenshots/demo when available.
-6. Update project descriptions to accurately state your role and contribution.
-7. Confirm client permission before publishing screenshots, logos, names, URLs or audit materials.
-8. This portfolio does not claim n8n or broader AI automation services.
+[ ] Confirm permission to display the supplied storefront screenshots and project/store names.
+[ ] Review the 15 project names, categories and descriptions for accuracy.
+[ ] Add a live website URL only if the store is currently public, verified and approved for display.
+[ ] Keep inactive stores as screenshot showcases.
+[ ] Do not add audit, CRO case-study or Tidio AI Chatbot sections; this portfolio is limited to Shopify Store Design & Development.
+[ ] Upload the CONTENTS of this folder to the root of the shopify-portfolio GitHub repository.
+[ ] Enable GitHub Pages from main / (root).
+[ ] Test the published portfolio on desktop and mobile.
+
+Published URL:
+https://emdadgithub2021.github.io/shopify-portfolio/

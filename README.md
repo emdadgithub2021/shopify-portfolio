@@ -1,28 +1,47 @@
 # Shopify Portfolio — Md. Emdadul Haque
 
-A GitHub Pages-ready portfolio featuring 15 Shopify storefront screenshot showcases and additional service sections for:
+A GitHub Pages-ready portfolio showcasing 15 Shopify storefront screenshot projects across multiple e-commerce niches.
 
-- Shopify development stores (development mode; not represented as publicly live)
-- Website auditing and CRO (screenshots and audit reports)
-- Tidio AI Chatbot implementation
+## Portfolio focus
 
-No n8n or broader AI automation services are included.
+- Shopify store design and development
+- Fashion and apparel
+- Jewelry and accessories
+- Print-on-demand and personalized gifts
+- Pet products
+- Home and living
+- Shapewear and activewear
+- Automotive accessories
+- Fashion and lifestyle
 
-## Publish
-1. Create a public GitHub repository named `shopify-portfolio`.
-2. Upload the contents of this folder to the repository root.
+This portfolio is intentionally limited to Shopify Store Design & Development. It does not include website auditing, CRO audit case studies, Tidio AI Chatbot, n8n, or broader AI automation services.
+
+## View the portfolio
+
+After GitHub Pages is enabled, the portfolio will be available at:
+
+https://emdadgithub2021.github.io/shopify-portfolio/
+
+## Publish with GitHub Pages
+
+1. Open the `shopify-portfolio` repository on GitHub.
+2. Upload the contents of this folder to the repository root (not the containing folder itself).
 3. Open **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-5. GitHub Pages will publish a URL similar to `https://YOUR-USERNAME.github.io/shopify-portfolio/`.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/(root)`, then click **Save**.
+6. Wait for the GitHub Pages deployment to finish, then open the URL above.
 
-## Add live website links
-Edit `projects.js` and add a verified public URL to the matching project's `liveUrl` field. Leave it empty for inactive stores. Cards without URLs remain screenshot showcases.
+## Project screenshots
 
-## Before publishing
-- Replace `your-email@example.com` in `index.html`.
-- Update each project description to state your exact contribution.
-- Add only verified public URLs for the 4–5 stores that are currently live.
-- Add development-store preview links only if access is intentionally available to the intended audience; otherwise keep them private and use screenshots or a walkthrough.
-- Add representative website-audit screenshots/report excerpts and Tidio AI Chatbot screenshots or a demo when ready.
-- Confirm permission to publicly display client screenshots, names, logos, reports and store links.
-- Do not imply inactive stores are live or claim improvements that were not measured.
+The `assets` folder contains the 15 supplied storefront screenshots, optimized as JPG images. Click a project preview on the website to view its screenshot at a larger size.
+
+## Live website links
+
+The current portfolio uses screenshot showcases only. No project is represented as currently live. If a storefront is confirmed publicly accessible and you have permission to link to it, add its verified URL to the matching `liveUrl` field in `projects.js` and update the card UI if you want to display live links.
+
+## Before sharing
+
+- Confirm that you have permission to publicly display each client/store screenshot and store name.
+- Review project names and descriptions for accuracy.
+- Add only verified public store URLs; do not imply inactive stores are live.
+- Check the published website on desktop and mobile.
