@@ -17,12 +17,25 @@ section{padding:70px 0}.section-head{display:flex;justify-content:space-between;
 .services{background:#eeece6;border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.service-card{background:#fff;border:1px solid var(--line);padding:25px 24px;min-height:175px;transition:transform .2s ease,box-shadow .2s ease}.service-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #17171710}.service-icon{width:38px;height:38px;display:grid;place-items:center;background:#f1eee8;color:var(--accent);font-size:20px;margin-bottom:14px}.service-card h3{font-size:17px;margin:0 0 7px;line-height:1.3}.service-card p{font-size:12px;color:var(--muted);margin:0;max-width:440px}
 .about{background:#fff}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:start}.about h2{font-size:clamp(27px,3.5vw,38px);line-height:1.13;letter-spacing:-.04em;margin:9px 0 17px;max-width:720px}.about p{font-size:13px;color:var(--muted);max-width:700px}.about-focus{display:grid;gap:10px;margin-top:20px}.about-focus span{font-size:12px;color:#45433f}.about-focus span:before{content:"✓";color:var(--accent);font-weight:800;margin-right:9px}
 .expertise{background:#f7f6f2}.expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.expertise-card{background:#fff;border:1px solid var(--line);padding:22px}.expertise-card h3{font-size:14px;margin:0 0 13px}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill-list span{background:#f7f6f2;padding:7px 10px;font-size:10px;border:1px solid var(--line);color:#555}
-.industries{background:#fff}.industry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}.industry-item{background:#f7f6f2;border:1px solid var(--line);padding:19px 18px;font-size:12px;font-weight:700;display:flex;align-items:center;gap:11px}.industry-item span{font-size:19px}
+.industries{background:linear-gradient(180deg,#f7f6f2 0%,#fff 100%)}
+.industries .section-head{display:block;text-align:center;max-width:780px;margin:0 auto 34px}
+.industries .section-head .eyebrow{margin-bottom:10px}
+.industries .section-head h2{margin:8px 0 10px}
+.industries .section-head p{max-width:700px;margin:0 auto;font-size:14px;line-height:1.7}
+.industry-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.industry-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:0 5px 18px #1717170a;transition:transform .22s ease,box-shadow .22s ease}
+.industry-item:hover{transform:translateY(-4px);box-shadow:0 14px 30px #17171714}
+.industry-image{width:100%;aspect-ratio:5/4;object-fit:cover;display:block;background:#eeece7;transition:transform .4s ease}
+.industry-item:hover .industry-image{transform:scale(1.035)}
+.industry-image-wrap{overflow:hidden;background:#eeece7}
+.industry-copy{padding:16px 17px 18px}
+.industry-copy h3{font-size:15px;line-height:1.3;margin:0 0 6px;color:var(--ink)}
+.industry-copy p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}
 .contact{background:var(--dark);color:#fff;text-align:center;padding:68px 0}.contact h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;margin:10px 0}.contact p{color:#c7c5c0;font-size:13px;max-width:650px;margin:0 auto}.contact .btn{background:#fff;color:var(--dark);border-color:#fff;margin-top:22px}footer{padding:24px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* Full-size screenshot viewer */
 .viewer{position:fixed;inset:0;background:#101010ed;z-index:30;display:none;align-items:center;justify-content:center;padding:30px}.viewer.open{display:flex}.viewer img{max-width:min(92vw,1000px);max-height:88vh;object-fit:contain;box-shadow:0 20px 70px #0008}.viewer-close{position:absolute;top:18px;right:22px;background:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}.viewer-caption{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#eee;font-size:12px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.preview{height:340px}.about-grid{grid-template-columns:1fr;gap:22px}.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:auto;min-height:66px;align-items:flex-start;flex-direction:column;padding:15px 0;gap:10px}nav{gap:14px;flex-wrap:wrap}nav a{font-size:11px}.hero{padding:62px 0 55px}.hero p{font-size:15px}section{padding:52px 0}.section-head{display:block}.count{display:block;margin-top:10px}.grid{grid-template-columns:1fr;gap:17px}.service-grid,.expertise-grid,.industry-grid{grid-template-columns:1fr}.service-card{min-height:0}.preview{height:420px}.card p{min-height:0}.viewer{padding:12px}.viewer img{max-width:96vw;max-height:84vh}}
+@media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:auto;min-height:66px;align-items:flex-start;flex-direction:column;padding:15px 0;gap:10px}nav{gap:14px;flex-wrap:wrap}nav a{font-size:11px}.hero{padding:62px 0 55px}.hero p{font-size:15px}section{padding:52px 0}.section-head{display:block}.count{display:block;margin-top:10px}.grid{grid-template-columns:1fr;gap:17px}.service-grid,.expertise-grid{grid-template-columns:1fr}.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.industry-copy{padding:12px}.industry-copy h3{font-size:13px}.industry-copy p{font-size:10px}.service-card{min-height:0}.preview{height:420px}.card p{min-height:0}.viewer{padding:12px}.viewer img{max-width:96vw;max-height:84vh}}
 </style>
 </head>
 <body>
@@ -70,9 +83,44 @@ section{padding:70px 0}.section-head{display:flex;justify-content:space-between;
 
 <section class="industries" id="industries">
   <div class="wrap">
-    <div class="section-head"><div><div class="eyebrow">Industries</div><h2>Industries I Work With</h2><p>Shopify storefront experiences tailored to different products, audiences and brand identities.</p></div></div>
+    <div class="section-head">
+      <div class="eyebrow">Industries</div>
+      <h2>Industries I Work With</h2>
+      <p><strong>Shopify Stores Across Different Product Niches</strong><br> I create engaging Shopify storefronts for diverse eCommerce industries, tailoring each store's design, functionality and shopping experience to its products, audience and brand identity.</p>
+    </div>
     <div class="industry-grid">
-      <div class="industry-item"><span aria-hidden="true">◈</span>Fashion &amp; Apparel</div><div class="industry-item"><span aria-hidden="true">✧</span>Beauty &amp; Skincare</div><div class="industry-item"><span aria-hidden="true">◇</span>Jewelry &amp; Accessories</div><div class="industry-item"><span aria-hidden="true">⌂</span>Home &amp; Lifestyle</div><div class="industry-item"><span aria-hidden="true">♡</span>Pet Products</div><div class="industry-item"><span aria-hidden="true">☼</span>Baby Products</div><div class="industry-item"><span aria-hidden="true">▣</span>Print on Demand</div>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Fashion model wearing an elegant contemporary outfit" loading="lazy"></div>
+        <div class="industry-copy"><h3>Fashion &amp; Apparel</h3><p>Clothing, streetwear, luxury fashion and accessories</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Skincare and beauty products arranged for a product campaign" loading="lazy"></div>
+        <div class="industry-copy"><h3>Beauty &amp; Skincare</h3><p>Skincare, cosmetics and personal care</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Elegant jewelry pieces displayed in a premium product setting" loading="lazy"></div>
+        <div class="industry-copy"><h3>Jewelry &amp; Accessories</h3><p>Fine jewelry, watches, bags and accessories</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Modern home interior with elegant furniture and decor" loading="lazy"></div>
+        <div class="industry-copy"><h3>Home &amp; Lifestyle</h3><p>Home decor, furniture and lifestyle products</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Dogs enjoying an outdoor lifestyle" loading="lazy"></div>
+        <div class="industry-copy"><h3>Pet Products</h3><p>Pet beds, toys, grooming and accessories</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Soft neutral baby and nursery lifestyle products" loading="lazy"></div>
+        <div class="industry-copy"><h3>Baby Products</h3><p>Baby clothing, toys and nursery essentials</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Blank apparel prepared for custom print-on-demand designs" loading="lazy"></div>
+        <div class="industry-copy"><h3>Print on Demand</h3><p>Custom apparel, mugs and personalized gifts</p></div>
+      </article>
+      <article class="industry-item">
+        <div class="industry-image-wrap"><img class="industry-image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Consumer gadgets and electronic accessories" loading="lazy"></div>
+        <div class="industry-copy"><h3>Dropshipping</h3><p>Trending products, gadgets and general merchandise</p></div>
+      </article>
     </div>
   </div>
 </section>
